@@ -5,10 +5,11 @@ body{
 }
 .black-white{
     color: black;
-    animation: white 4s infinite;
+    animation: white 4s linear infinite;
     font-size: 40px;
 }
 @keyframes white{
     0%{color: black;}
+    50%{color: green;}
     100%{color: white;}
 }
