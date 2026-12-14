@@ -1,0 +1,14 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.black-white{
+    color: black;
+    animation: white 4s infinite;
+    font-size: 40px;
+}
+@keyframes white{
+    0%{color: black;}
+    100%{color: white;}
+}
